@@ -188,7 +188,7 @@ endif ()
 if (ENABLE_WEB_AUTHN)
     # This port answers Web Authentication itself. The authenticators upstream
     # builds (Touch ID, USB HID and NFC security keys, and their mocks) need
-    # platform device access that KunanyiOS does not provide, and their manager
+    # platform device access that air/OS does not provide, and their manager
     # and panel go with them. The WebProcess side is portable and stays.
     list(APPEND WebKit_UNIFIED_SOURCE_EXCLUDES
         "UIProcess/WebAuthentication/WebAuthenticatorCoordinatorProxy\\.cpp"

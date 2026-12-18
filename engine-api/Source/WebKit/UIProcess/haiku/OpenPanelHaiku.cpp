@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
+/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 
 #include "config.h"
 #include "OpenPanelHaiku.h"

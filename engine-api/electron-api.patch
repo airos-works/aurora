@@ -103,7 +103,7 @@
 --- /dev/null
 +++ b/Source/WebKit/UIProcess/API/haiku/WebKitEmbedding.h
 @@ -0,0 +1,54 @@
-+/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
++/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 +
 +#pragma once
 +
@@ -160,7 +160,7 @@
 --- /dev/null
 +++ b/Source/WebKit/UIProcess/API/haiku/WebKitViewEmbedding.cpp
 @@ -0,0 +1,487 @@
-+/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
++/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 +
 +// BWebKitView's embedding interfaces (WebKitEmbedding.h): user scripts,
 +// script messages with replies, script evaluation and URL scheme handlers.
@@ -650,7 +650,7 @@
 --- /dev/null
 +++ b/Source/WebKit/UIProcess/haiku/OpenPanelHaiku.h
 @@ -0,0 +1,19 @@
-+/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
++/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 +
 +#pragma once
 +
@@ -672,7 +672,7 @@
 --- /dev/null
 +++ b/Source/WebKit/UIProcess/haiku/OpenPanelHaiku.cpp
 @@ -0,0 +1,163 @@
-+/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
++/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 +
 +#include "config.h"
 +#include "OpenPanelHaiku.h"

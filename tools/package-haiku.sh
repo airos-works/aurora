@@ -11,7 +11,7 @@ BUILD=${BUILD:-$ROOT/build}
 VERSION=$(sed -n 's/.*"version": "\(.*\)".*/\1/p' "$ROOT/runtime/package.json" | head -1)
 # The package's revision: raise it for a new package of the same version
 # (pkgman does not replace an installed package with an equal version).
-REVISION=2
+REVISION=3
 ARCH=$(uname -m)
 STAGE=$(mktemp -d "${TMPDIR:-/tmp}/aurora-package.XXXXXX")
 trap 'rm -rf "$STAGE"' EXIT
@@ -46,9 +46,9 @@ app's windows are native Haiku windows drawn by Summit's WebKit engine. Pages ge
 Electron's preload scripts, ipcRenderer and contextBridge, and Node.js with \
 nodeIntegration; menus, dialogs, the clipboard, notifications and the key store \
 are Haiku's own."
-packager		"KunanyiOS contributors"
-vendor			"KunanyiOS"
-copyrights		{ "2026 KunanyiOS contributors" }
+packager		"air/OS contributors"
+vendor			"air/OS"
+copyrights		{ "2026 air/OS contributors" }
 licenses		{ "MIT" }
 provides {
 	aurora = $VERSION

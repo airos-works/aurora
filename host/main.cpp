@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: MIT */
+/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: MIT */
 
 // aurora-host: the native half of the Aurora runtime. The Node.js main
 // process (runtime/lib/host.js) starts it and drives it over stdin/stdout.

@@ -130,7 +130,7 @@
 --- /dev/null
 +++ b/Source/WebKit/UIProcess/haiku/EmbeddingHaiku.h
 @@ -0,0 +1,15 @@
-+/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: BSD-2-Clause */
++/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: BSD-2-Clause */
 +
 +#pragma once
 +

@@ -1,6 +1,6 @@
 # Aurora
 
-Aurora runs Electron apps on Haiku and KunanyiOS. The name comes from the
+Aurora runs Electron apps on Haiku and air/OS. The name comes from the
 aurora australis, which is made by electrons.
 
 Electron itself is Chromium plus Node.js, and Chromium does not run on Haiku.

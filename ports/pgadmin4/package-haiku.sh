@@ -11,7 +11,7 @@ VERSION=${2:?version}
 OUT=${3:?output directory}
 # The package's revision: raise it for a new package of the same pgAdmin
 # (pkgman does not replace an installed package with an equal version).
-REVISION=5
+REVISION=6
 ARCH=${ARCH:-$(uname -m)}
 if [[ -n ${HAIKU_HOST_TOOLS:-} ]]; then
 	TOOLS=$HAIKU_HOST_TOOLS
@@ -78,8 +78,8 @@ summary			"The administration and development platform for PostgreSQL"
 description		"pgAdmin 4 is the most popular and feature rich open source administration \
 and development platform for PostgreSQL. This is its desktop app, which runs on Haiku \
 with Aurora; the pgAdmin server runs from its own Python environment."
-packager		"KunanyiOS contributors"
-vendor			"KunanyiOS"
+packager		"air/OS contributors"
+vendor			"air/OS"
 copyrights		{ "2013-2026 The pgAdmin Development Team" }
 licenses		{ "pgAdmin" }
 urls			{ "https://www.pgadmin.org/" }

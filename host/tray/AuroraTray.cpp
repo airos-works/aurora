@@ -1,4 +1,4 @@
-/* Copyright (C) 2026 KunanyiOS contributors. SPDX-License-Identifier: MIT */
+/* Copyright (C) 2026 air/OS contributors. SPDX-License-Identifier: MIT */
 
 // aurora-tray: the Deskbar half of Electron's Tray. Deskbar loads this add-on
 // by its signature and makes an AuroraTrayItem from the archive aurora-host
