@@ -126,4 +126,11 @@ void SetEngineExecutablePath()
     }
 }
 
+void UseApplicationEngineDefaults()
+{
+    // Read by the engine when it makes a page's preferences, in this process.
+    // Not overwritten: a user who sets it keeps the browser's behaviour.
+    setenv("SUMMIT_LOCAL_NETWORK_ACCESS", "0", 0);
+}
+
 } // namespace aurora

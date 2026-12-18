@@ -11,7 +11,7 @@ VERSION=${2:?version}
 OUT=${3:?output directory}
 # The package's revision: raise it for a new package of the same pgAdmin
 # (pkgman does not replace an installed package with an equal version).
-REVISION=4
+REVISION=5
 ARCH=${ARCH:-$(uname -m)}
 if [[ -n ${HAIKU_HOST_TOOLS:-} ]]; then
 	TOOLS=$HAIKU_HOST_TOOLS

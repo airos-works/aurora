@@ -94,6 +94,9 @@ int main(int argc, char** argv)
     // Started from Deskbar as a packaged app: run the app's runtime as our child.
     if (!aurora::StartRuntimeIfLauncher(argc, argv))
         aurora::InitProtocolOutput();
+    // After the runtime was started: the app's own processes keep the
+    // environment they were given.
+    aurora::UseApplicationEngineDefaults();
     aurora::HostApp application(signature.c_str());
     if (application.InitCheck() != B_OK) {
         fprintf(stderr, "aurora-host: cannot start the application %s: %s\n", signature.c_str(), strerror(application.InitCheck()));

@@ -145,6 +145,10 @@ its Python server.
   - **Sessions:** partitions, `session.cookies` (get, set and remove,
     HttpOnly included) and `clearStorageData`/`clearCache`/`clearData`. An
     origin limits clearing to that origin's cookies.
+  - **Local servers:** pages reach this computer and the local network as
+    in Electron, without Summit's Local Network Access question (the
+    browser's, which an app's pages would fail); set
+    `SUMMIT_LOCAL_NETWORK_ACCESS=1` to keep it.
 - **Present but inert:** `webRequest` hooks, `globalShortcut`, `powerMonitor`, `autoUpdater` (packages update through
   pkgman), `crashReporter`, DevTools.
 - **Not available:** `BrowserView`/`WebContentsView`, `desktopCapturer`,
